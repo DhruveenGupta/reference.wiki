@@ -8,6 +8,9 @@ Sun
 Mon
 - Math chapter 1.3
 
+Tue
+- 
+
 Wed
 - Math Test for 1.2 and 1.3
 
